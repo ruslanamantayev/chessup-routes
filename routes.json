@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "auto_fallback": false,
+  "auto_fallback": true,
   "routes": [
     {
       "web": "https://chessup.online/coach/",
@@ -12,7 +12,7 @@
     }
   ],
   "signed": {
-    "payload": "eyJ2IjoyLCJpc3N1ZWQiOjE3OTY1NDY2MDksImF1dG9fZmFsbGJhY2siOmZhbHNlLCJyb3V0ZXMiOlt7IndlYiI6Imh0dHBzOi8vY2hlc3N1cC5vbmxpbmUvY29hY2gvIiwiYXBpIjoiaHR0cHM6Ly9jaGVzc3VwLm9ubGluZS9hcGkifSx7IndlYiI6Imh0dHBzOi8vci5jaGVzc3VwLm9ubGluZTo4NDQzL2NvYWNoLyIsImFwaSI6Imh0dHBzOi8vci5jaGVzc3VwLm9ubGluZTo4NDQzL2FwaSJ9XSwibWlycm9ycyI6WyJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vcnVzbGFuYW1hbnRheWV2L2NoZXNzdXAtcm91dGVzL21haW4vcm91dGVzLmpzb24iLCJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvZ2gvcnVzbGFuYW1hbnRheWV2L2NoZXNzdXAtcm91dGVzQG1haW4vcm91dGVzLmpzb24iXX0=",
-    "sig": "NOflHdmIz70tiPs1aA5EhKVGVShBsxYA1CRSxsgALvF9EslOlcT88LFmGrnJPVDcG9PqZOgMXh2zTFaGU/SyDw=="
+    "payload": "eyJ2IjoyLCJpc3N1ZWQiOjE3OTY2Njg2OTQsImF1dG9fZmFsbGJhY2siOnRydWUsInJvdXRlcyI6W3sid2ViIjoiaHR0cHM6Ly9jaGVzc3VwLm9ubGluZS9jb2FjaC8iLCJhcGkiOiJodHRwczovL2NoZXNzdXAub25saW5lL2FwaSJ9LHsid2ViIjoiaHR0cHM6Ly9yLmNoZXNzdXAub25saW5lOjg0NDMvY29hY2gvIiwiYXBpIjoiaHR0cHM6Ly9yLmNoZXNzdXAub25saW5lOjg0NDMvYXBpIn1dLCJtaXJyb3JzIjpbImh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9ydXNsYW5hbWFudGF5ZXYvY2hlc3N1cC1yb3V0ZXMvbWFpbi9yb3V0ZXMuanNvbiIsImh0dHBzOi8vY2RuLmpzZGVsaXZyLm5ldC9naC9ydXNsYW5hbWFudGF5ZXYvY2hlc3N1cC1yb3V0ZXNAbWFpbi9yb3V0ZXMuanNvbiJdfQ==",
+    "sig": "07YeiJfJSY7B7rbU06yUzgpgBukfMMUapbqASzjRIrSsGPbcpYuyfCXaverEN7iNITUl/TFHWDcHzGY4PepiCQ=="
   }
 }
